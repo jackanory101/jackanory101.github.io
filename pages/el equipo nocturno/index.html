@@ -52,6 +52,10 @@
 
 		<main id="main">Loading media...</main>
 
+		<div id="links">
+			<a href="media/DOCS/Starling%20murmuration/murmuration.html">Starling murmuration</a>
+		</div>
+
 		<!-- Load media snippet -->
 		<script>
 			fetch("media_snippet.html")
@@ -72,6 +76,15 @@
 					console.error("Error loading snippet:", error);
 				});
 		</script>
+
+		<!--Hide empty #links div-->
+		<script>
+			const links = document.getElementById('links');
+			if (links && !links.textContent.trim() && links.children.length === 0) {
+			  links.hidden = true;
+			}
+		</script>
+
 
 		<!-- Electric edge effect -->
 		

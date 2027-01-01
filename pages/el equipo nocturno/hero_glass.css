@@ -377,6 +377,14 @@ hr {
 	max-width: 37.5rem; /* ~600px */
 }
 
+/*for DOCS insertion*/
+#links {
+	padding: 10px 10px 10px 40px;
+}
+#links a {
+	color: #6567cd;
+}
+
 /* ===== HOME SIGIL (GLITCH CONTROL NODE) ===== */
 
 .home-sigil {

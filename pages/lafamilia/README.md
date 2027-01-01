@@ -1,4 +1,7 @@
 # La Familia jackanory101 
+
+See also [html_snip_from_files.py_README.html](file:///c:/xampp/htdocs/github/jackanory101.github.io/pages/lafamilia/html_snip_from_files.py_README.html) & [html_snip_from_media.py_README.html](file:///c:/xampp/htdocs/github/jackanory101.github.io/pages/lafamilia/html_snip_from_media.py_README.html).
+
 ## Update
 
 Media files in `media` folder (including audio, video and images) automatically inserted into generated [media_snippet.html](file:///c:/xampp/htdocs/github/jackanory101.github.io/pages/lafamilia/media/media_snippet.html) file via script [html_snip_from_media.py](file:///c:/cygwin64/home/tom/bin/programming/html/html_snip_from_media.py) and called by `.bat` script [html_snip_from_media.bat](file:///c:/xampp/htdocs/github/jackanory101.github.io/pages/lafamilia/media/html_snip_from_media.bat). See [README.md](file:///c:/xampp/htdocs/github/jackanory101.github.io/pages/el equipo nocturno/README.md). This snippet *included* in [index.html](file:///c:/xampp/htdocs/github/jackanory101.github.io/pages/lafamilia/media/index.html) by javascript.

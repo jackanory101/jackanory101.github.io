@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Tom Fawkes" />
+  <title>html_snip_from_media.py_README</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+    /* override style defined above for columns.lua */
+    div.columns { display: inherit ; gap: inherit ; }
+    /* override style defined above for numbered source code */
+    pre.numberSource { margin-left: inherit !important ; border-left: none !important ; padding-left: inherit !important ; }
+  </style>
+  <link rel="stylesheet" href="file://c:/Users/tom/Documents/bin/apps/pandoc_templates/css\baskerville-panam.css" />
+  <link rel="stylesheet" href="/styles\baskerville-panam.css" />
+</head>
+<body>
+<nav id="TOC" role="doc-toc">
+<ul class="incremental">
+<li><a href="#html_snip_from_media.py"
+id="toc-html_snip_from_media.py">html_snip_from_media.py</a>
+<ul class="incremental">
+<li><a href="#folder-layout" id="toc-folder-layout">Folder
+layout</a></li>
+<li><a href="#running-it" id="toc-running-it">Running it</a></li>
+<li><a href="#what-it-produces" id="toc-what-it-produces">What it
+produces</a></li>
+<li><a href="#media" id="toc-media">Media</a></li>
+<li><a href="#documents" id="toc-documents">Documents</a></li>
+<li><a href="#descript.ion" id="toc-descript.ion">descript.ion</a></li>
+<li><a href="#previewing-locally" id="toc-previewing-locally">Previewing
+locally</a></li>
+<li><a href="#publishing" id="toc-publishing">Publishing</a></li>
+</ul></li>
+</ul>
+</nav>
+<div id="main">
+<h1 id="html_snip_from_media.py">html_snip_from_media.py</h1>
+<p>Builds the media section and the document links for the site from the
+files in <code>media/</code>.</p>
+<h2 id="folder-layout">Folder layout</h2>
+<pre><code>site/
+├── html_snip_from_media.py
+├── index.html
+├── media_snippet.html      (generated)
+├── docs_snippet.html       (generated)
+└── media/
+    ├── descript.ion        (optional)
+    ├── Some Folder/
+    │   ├── descript.ion    (optional)
+    │   └── track.mp3
+    ├── DOCS/               documents, sub-folders allowed
+    └── _DEV/               ignored</code></pre>
+<h2 id="running-it">Running it</h2>
+<p>From Git Bash or Cygwin, in the folder containing
+<code>index.html</code> and <code>media/</code>:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./html_snip_from_media.py</span></span></code></pre></div>
+<p>The script runs itself with the Windows Python set in <code>PY</code>
+near the top. Change that line if Python moves. Save the script with
+Unix (LF) line endings.</p>
+<h2 id="what-it-produces">What it produces</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output</th>
+<th>Contents</th>
+<th>How it reaches the page</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>media_snippet.html</code></td>
+<td>players, images and download links</td>
+<td><code>index.html</code> loads it into <code>&lt;main&gt;</code> with
+JavaScript</td>
+</tr>
+<tr class="even">
+<td><code>index.html</code></td>
+<td>document links inside <code>&lt;div id="links"&gt;</code></td>
+<td>written directly by the script</td>
+</tr>
+<tr class="odd">
+<td><code>docs_snippet.html</code></td>
+<td>a copy of the document links</td>
+<td>not used by the page</td>
+</tr>
+</tbody>
+</table>
+<p>Each run overwrites the two snippet files and replaces
+<strong>everything</strong> inside <code>&lt;div id="links"&gt;</code>.
+The rest of <code>index.html</code> is left as it is.</p>
+<h2 id="media">Media</h2>
+<p>All of <code>media/</code> is scanned, except <code>media/DOCS</code>
+and any folder named exactly <code>_DEV</code>.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Kind</th>
+<th>File types</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Audio</td>
+<td><code>.mp3</code>, <code>.m4a</code>, <code>.opus</code>,
+<code>.flac</code>, <code>.wav</code></td>
+</tr>
+<tr class="even">
+<td>Video</td>
+<td><code>.mp4</code>, <code>.webm</code>, <code>.ogv</code></td>
+</tr>
+<tr class="odd">
+<td>Image</td>
+<td><code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>,
+<code>.gif</code>, <code>.webp</code>, <code>.svg</code></td>
+</tr>
+</tbody>
+</table>
+<p>Each file gets a player or image, its description (if any) and a
+download link.</p>
+<ul class="incremental">
+<li>Folders appear in reverse alphabetical order, and files within each
+in alphabetical order.</li>
+<li>Files directly in <code>media/</code> come last, with no title.</li>
+<li>A folder’s title is its description, or otherwise its path below
+<code>media/</code>.</li>
+<li>A folder ending in <code>-</code> has no title, but its files are
+still shown.</li>
+<li>Folders with no media files of their own are left out.</li>
+</ul>
+<h2 id="documents">Documents</h2>
+<p>Files in <code>media/DOCS</code> and its sub-folders with these types
+are linked: <code>.html</code>, <code>.pdf</code>, <code>.epub</code>,
+<code>.docx</code>, <code>.vcf</code>, <code>.ics</code>,
+<code>.txt</code>, <code>.md</code>, <code>.zip</code>.</p>
+<ul class="incremental">
+<li>The link text is the file’s description, or otherwise its filename
+including the extension.</li>
+<li>Links are separated by <code>|</code> and sorted by path, ignoring
+capitals.</li>
+<li>If <code>media/DOCS</code> doesn’t exist, <code>index.html</code> is
+not changed, so any earlier links remain. If it exists but has no
+matching files, the links div is emptied.</li>
+</ul>
+<h2 id="descript.ion">descript.ion</h2>
+<p>An optional text file giving one description per line:</p>
+<pre><code>track.mp3   Opening theme
+&quot;My Talk.pdf&quot; Slides from the talk
+Some Folder A nicer folder title</code></pre>
+<ul class="incremental">
+<li>Separate the name and description with a tab, or with a space. With
+a space, quote names that contain spaces.</li>
+<li>A file is described in the <code>descript.ion</code> in <strong>its
+own</strong> folder.</li>
+<li>A folder’s title is set in the <code>descript.ion</code> in its
+<strong>parent</strong> folder. This applies to media folders only.</li>
+<li>Names are matched ignoring capitals. Lines starting with
+<code>;</code> are ignored.</li>
+<li>Descriptions are inserted as raw HTML. Don’t use
+<code>&lt;/div&gt;</code> in a document’s description, as it would break
+the next update of the links div.</li>
+<li>UTF-8, UTF-16 and Windows ANSI files are read, and Total Commander
+or 4DOS extra data is handled.</li>
+</ul>
+<h2 id="previewing-locally">Previewing locally</h2>
+<p>Opening <code>index.html</code> straight from disk won’t load the
+media, because browsers block the JavaScript request. Serve the folder
+instead:</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;c:/Users/tom/Documents/bin/apps/python/python-313/python.exe&quot;</span> <span class="at">-m</span> http.server</span></code></pre></div>
+<p>Then open <a href="http://localhost:8000"
+class="uri">http://localhost:8000</a>.</p>
+<h2 id="publishing">Publishing</h2>
+<p>Upload <code>index.html</code>, <code>media_snippet.html</code>, the
+stylesheet <code>hero_glass.css</code> and the <code>media/</code>
+folder.</p>
+</div>
+</body>
+</html>
