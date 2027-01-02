@@ -1,2 +1,3 @@
 .nojekyll without this, github refuses to acknowledge folders beginning with "_"
-index.html REMOVE LOCAL FILE LINKS AND AUTHOR etc WITH VIM SCRIPT!
+index.html process this with \n:so c:/xampp/htdocs/github/fix-html-for-httpd.vim\n\nREMOVE LOCAL FILE LINKS AND AUTHOR etc WITH VIM SCRIPT!Â
+index.md process this with \co
