@@ -11,7 +11,7 @@
 - [pano cassie](pages/pano-cassie/)
 - [autotyper](pages/misc/autotyper.html)
 - [bob jagger](pages/misc/bob-jagger.html)
-- [video tv demo](pages/misc/tv-video.html)
+- [tv demo](pages/misc/tv-video.html)
 - [murmuration](pages/murmuration/murmuration.html)
 - [bibliomancy](pages/misc/bibliomancy.html)
 <!--- [triangulate](pages/triangulate/gps-triangulate-calculate-height-scripts.html)-->
