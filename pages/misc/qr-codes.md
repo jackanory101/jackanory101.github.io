@@ -5,21 +5,30 @@
 
 :::{#content}
 
-![[jackanory101 index](./)](/_media/qrcodes/jackanory101.png)
+![[jackanory101 index](/)](/_media/qrcodes/jackanory101.png)
 
-![[townacarra](./pages/townacarra/index.html)](/_media/qrcodes/townacarra.png)
+![[townacarra](/pages/townacarra/index.html)](/_media/qrcodes/townacarra.png)
 
-![[ai-images](./pages/ai-images/index.html)](/_media/qrcodes/ai-images.png)
+![[ai images](/pages/ai-images/index.html)](/_media/qrcodes/ai-images.png)
 
-![[bob jagger](./pages/misc/bob-jagger.html)](/_media/qrcodes/bob-jagger.png)
+![[bob jagger](/pages/misc/bob-jagger.html)](/_media/qrcodes/bob-jagger.png)
 
-![[autotyper](./pages/misc/autotyper.html)](/_media/qrcodes/autotyper.png)
+![[autotyper](/pages/misc/autotyper.html)](/_media/qrcodes/autotyper.png)
 
-![[ouroboros](./pages/ouroboros/index.html)](/_media/qrcodes/ouroboros.png)
+![[ouroboros](/pages/ouroboros/index.html)](/_media/qrcodes/ouroboros.png)
 
-![[vid in tv demo](./pages/misc/tv-video.html)](/_media/qrcodes/vid-in-tv-demo.png)
+![[tv demo](/pages/misc/tv-video.html)](/_media/qrcodes/vid-in-tv-demo.png)
 
-![[pano cassie](./pages/pano-cassie/)](/_media/qrcodes/pano-cassie.png)
+![[pano cassie](/pages/pano-cassie/)](/_media/qrcodes/pano-cassie.png)
+
+![[murmuration](/pages/murmuration/murmuration.html)](/_media/qrcodes/murmuration.png)
+
+![[leaflets](/pages/leaflets/)](/_media/qrcodes/leaflets.png)
+
+![[bibliomancy](/pages/misc/bibliomancy.html)](/_media/qrcodes/bibliomancy.png)
+
+![[el equipo](/pages/el equipo nocturno)](/_media/qrcodes/el-equipo.png)
+
 
 :::
 

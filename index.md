@@ -16,7 +16,7 @@
 - [bibliomancy](pages/misc/bibliomancy.html)
 <!--- [triangulate](pages/triangulate/gps-triangulate-calculate-height-scripts.html)-->
 - [leaflets](pages/leaflets)
-- [... other links](pages/index.html)
+- <span style="font-size: smaller">[... more](pages/index.html)</span>
 <!--- [zoom audio](pages/zoom/zoom.html)-->
 
 
