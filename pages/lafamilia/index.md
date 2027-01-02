@@ -39,8 +39,7 @@ opacity: 60%;
 
 <!--links start-->
 
-[Starling murmuration simulation](docs/murmuration/murmuration.html)  
-[Second is next paradox](docs/XXX.html)  
+[Second is next paradox](docs/Second%20is%20next%20paradox.html)  
 
 <!--links end-->
 
